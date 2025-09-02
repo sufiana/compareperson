@@ -84,7 +84,6 @@
                                         <td></td>
                                         <td></td>
                                     </tr>
-
                                     <tr>
                                         <td>Tempat Lahir</td>
                                         <td>{{ $person->place_birth }}</td>
